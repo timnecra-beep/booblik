@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4f46e5">
+    <meta name="description" content="PWA Landing Page">
+    <title>Landing Page</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">MyApp</div>
+            <button class="install-btn" id="installBtn" hidden>Установить</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Добро пожаловать в MyApp</h1>
+                <p>Создайте аккаунт и получите доступ к эксклюзивным возможностям</p>
+                <a href="#register" class="cta-button">Зарегистрироваться</a>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <h3>Быстро</h3>
+                <p>Мгновенный доступ ко всем функциям</p>
+            </div>
+            <div class="feature">
+                <h3>Надёжно</h3>
+                <p>Ваши данные всегда в безопасности</p>
+            </div>
+            <div class="feature">
+                <h3>Удобно</h3>
+                <p>Работает даже без интернета</p>
+            </div>
+        </section>
+
+        <section class="register-section" id="register">
+            <div class="form-container">
+                <h2>Регистрация</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="submit-btn">Зарегистрироваться</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 MyApp. Все права защищены.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
